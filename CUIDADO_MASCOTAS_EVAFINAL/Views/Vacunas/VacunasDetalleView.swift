@@ -11,7 +11,9 @@ import SwiftUI
 
 struct VacunasDetalleView: View {
     @ObservedObject var mascota: Mascota
-
+    
+    @State private var mostrarAgregarVacuna = false
+    
     private var totalAplicadas: Int {
         mascota.vacunasArray.filter { $0.estado == .aplicada }.count
     }
@@ -66,7 +68,30 @@ struct VacunasDetalleView: View {
         }
         .navigationTitle(mascota.nombre)
         .navigationBarTitleDisplayMode(.inline)
-    }
+        // Botón azul inferior fijo parecido al diseño de tu app
+                .safeAreaInset(edge: .bottom) {
+                    Button(action: {
+                        mostrarAgregarVacuna = true
+                    }) {
+                        HStack {
+                            Image(systemName: "plus")
+                                .font(.system(size: 16, weight: .bold))
+                            Text("AGREGAR VACUNA")
+                                .font(.headline.weight(.bold))
+                        }
+                        .foregroundColor(.white)
+                        .frame(maxWidth: .infinity)
+                        .frame(height: 54)
+                        .background(Color.blue)
+                        .cornerRadius(27)
+                        .padding(.horizontal, 20)
+                        .padding(.vertical, 10)
+                    }
+                    .background(.ultraThinMaterial)
+                }
+                .sheet(isPresented: $mostrarAgregarVacuna) {
+                    AgregarVacunaSheet(mascota: mascota)
+                }    }
 
     private func resumen(numero: Int, texto: String, color: Color) -> some View {
         VStack(spacing: 2) {
