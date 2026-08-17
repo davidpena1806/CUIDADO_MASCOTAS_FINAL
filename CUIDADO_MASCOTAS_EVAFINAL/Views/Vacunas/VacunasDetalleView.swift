@@ -40,7 +40,7 @@ struct VacunasDetalleView: View {
                 .padding(.vertical, 8)
                 .listRowSeparator(.hidden)
             }
-
+            
             if !mascota.vacunasArray.isEmpty {
                 Section {
                     HStack(spacing: 20) {
@@ -54,7 +54,7 @@ struct VacunasDetalleView: View {
                     .listRowSeparator(.hidden)
                 }
             }
-
+            
             Section("Vacunas") {
                 if mascota.vacunasArray.isEmpty {
                     Text("Sin vacunas registradas todavía.")
@@ -77,30 +77,7 @@ struct VacunasDetalleView: View {
                 }
             }
         }
-        // Botón azul inferior fijo parecido al diseño de tu app
-                .safeAreaInset(edge: .bottom) {
-                    Button(action: {
-                        mostrarAgregarVacuna = true
-                    }) {
-                        HStack {
-                            Image(systemName: "plus")
-                                .font(.system(size: 16, weight: .bold))
-                            Text("AGREGAR VACUNA")
-                                .font(.headline.weight(.bold))
-                        }
-                        .foregroundColor(.white)
-                        .frame(maxWidth: .infinity)
-                        .frame(height: 54)
-                        .background(Color.blue)
-                        .cornerRadius(27)
-                        .padding(.horizontal, 20)
-                        .padding(.vertical, 10)
-                    }
-                    .background(.ultraThinMaterial)
-                }
-                .sheet(isPresented: $mostrarAgregarVacuna) {
-                    AgregarVacunaSheet(mascota: mascota)
-                }    }
+    }
 
     private func resumen(numero: Int, texto: String, color: Color) -> some View {
         VStack(spacing: 2) {
