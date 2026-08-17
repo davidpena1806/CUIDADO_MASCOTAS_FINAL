@@ -57,5 +57,3 @@ Sigue sin haber pantallas de edición, ni notificaciones, ni gatos, ni backend p
 5. Prueba el caso que reportaste: "+ AGREGAR" → nombre "Diego" (o cualquiera) → escribe "pastor alemán" en Raza → GUARDAR ya debería habilitarse apenas completes también la edad.
 
 > Nota sobre datos existentes: si ya habías corrido una versión anterior del proyecto en el mismo simulador, Core Data debería migrar el nuevo campo automáticamente. Si de todos modos ves un error raro al primer arranque, borra la app del simulador (mantener presionado el ícono → Eliminar) y vuelve a correr desde Xcode para partir de una base de datos limpia.
-
-Si al compilar sale algún error, mándame el texto exacto o una captura del Issue Navigator y lo corrijo.
