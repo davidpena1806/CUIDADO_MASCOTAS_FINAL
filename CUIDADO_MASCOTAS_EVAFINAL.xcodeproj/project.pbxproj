@@ -34,6 +34,7 @@
 		9546E8CD555F0A7162971189 /* Mascota+CoreDataClass.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C6F8CCBAA8D0878B57D8F17 /* Mascota+CoreDataClass.swift */; };
 		B178760D4B500A3B22E3E439 /* Raza.swift in Sources */ = {isa = PBXBuildFile; fileRef = 600665F4C4529C5A3F7DD64C /* Raza.swift */; };
 		B2FF4A7D11D442A23B9A7D62 /* CUIDADO_MASCOTAS_EVAFINALApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87B05E08F233DD22B3701748 /* CUIDADO_MASCOTAS_EVAFINALApp.swift */; };
+		B71A53DE3032C45A00509A13 /* AsignarVacunasView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B71A53DD3032C45A00509A13 /* AsignarVacunasView.swift */; };
 		B7F9D5F530329E0900D9AA30 /* AgregarVacunaSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7F9D5F430329DF300D9AA30 /* AgregarVacunaSheet.swift */; };
 		D5B19D92BED4C9CB50E180C5 /* Mascota+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1CDBD5299F6F87E7ED8AEF1F /* Mascota+Extensions.swift */; };
 		DA270D72B2C1746C270241BF /* AgregarMascotaView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E5C2EA7E51C14A3C0F1880E /* AgregarMascotaView.swift */; };
@@ -79,6 +80,7 @@
 		B47ADA83B6597BFF3469AB00 /* Vacuna+CoreDataProperties.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Vacuna+CoreDataProperties.swift"; sourceTree = "<group>"; };
 		B65CCFB71C02E4114E7684B1 /* Vacuna+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Vacuna+Extensions.swift"; sourceTree = "<group>"; };
 		B6DB2F510B18F774FED6BF81 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		B71A53DD3032C45A00509A13 /* AsignarVacunasView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AsignarVacunasView.swift; sourceTree = "<group>"; };
 		B7F9D5F430329DF300D9AA30 /* AgregarVacunaSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgregarVacunaSheet.swift; sourceTree = "<group>"; };
 		ED3E6E54F64606FE6105F6C2 /* AgregarMascotaViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgregarMascotaViewModel.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -160,6 +162,7 @@
 				B7F9D5F430329DF300D9AA30 /* AgregarVacunaSheet.swift */,
 				79C85241BCA3C09DB6E8E1C9 /* VacunaRowView.swift */,
 				18EEF2D25A46DC98D09D481B /* VacunasDetalleView.swift */,
+				B71A53DD3032C45A00509A13 /* AsignarVacunasView.swift */,
 			);
 			path = Vacunas;
 			sourceTree = "<group>";
@@ -312,6 +315,7 @@
 			files = (
 				649FB60AE6DFB3D322A6BAB5 /* RazaTraducciones.swift in Sources */,
 				7B3727EF21B68239454256E0 /* CampoContrasenaView.swift in Sources */,
+				B71A53DE3032C45A00509A13 /* AsignarVacunasView.swift in Sources */,
 				629060C1CE39242420FF0777 /* CampoTextoView.swift in Sources */,
 				B2FF4A7D11D442A23B9A7D62 /* CUIDADO_MASCOTAS_EVAFINALApp.swift in Sources */,
 				9546E8CD555F0A7162971189 /* Mascota+CoreDataClass.swift in Sources */,
