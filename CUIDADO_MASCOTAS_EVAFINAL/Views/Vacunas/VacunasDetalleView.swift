@@ -68,6 +68,15 @@ struct VacunasDetalleView: View {
         }
         .navigationTitle(mascota.nombre)
         .navigationBarTitleDisplayMode(.inline)
+        .toolbar {
+            ToolbarItem(placement: .topBarTrailing) {
+                NavigationLink {
+                    AsignarVacunasView(mascota: mascota)
+                } label: {
+                    Image(systemName: "plus")
+                }
+            }
+        }
         // Botón azul inferior fijo parecido al diseño de tu app
                 .safeAreaInset(edge: .bottom) {
                     Button(action: {
