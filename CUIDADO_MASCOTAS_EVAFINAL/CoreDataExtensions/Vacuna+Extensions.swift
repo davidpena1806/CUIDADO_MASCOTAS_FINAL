@@ -32,8 +32,6 @@ enum EstadoVacuna {
 
 extension Vacuna {
 
-    /// Estado de la vacuna: Aplicada, Vencida (no aplicada y la fecha ya pasó)
-    /// o Próxima (no aplicada y la fecha todavía no llega).
     var estado: EstadoVacuna {
         if aplicada { return .aplicada }
         return fecha < Date() ? .vencida : .proxima
